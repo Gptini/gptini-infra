@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars and fill in the values
+
+aws_region = "ap-northeast-2"
+environment = "prod"
+domain_name = "gptini.org"
+
+# EC2
+ec2_instance_type = "t3.micro"
+ec2_key_name      = "your-key-pair-name"  # Create in AWS Console first
+
+# RDS
+db_instance_class = "db.t3.micro"
+db_name           = "gptini"
+db_username       = "gptini_admin"
+db_password       = "your-secure-password-here"  # Use a strong password!
