@@ -52,3 +52,10 @@ variable "db_password" {
   type        = string
   sensitive   = true
 }
+
+# Local development
+variable "my_ip" {
+  description = "Your IP address for local DB access (CIDR format, e.g., 1.2.3.4/32)"
+  type        = string
+  default     = "0.0.0.0/0" # 개발 편의상 전체 허용, 보안 필요시 특정 IP로 변경
+}
